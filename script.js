@@ -30,3 +30,38 @@ let Habits =[
     completeDates: []
 }
 ]  
+   function createHabitCard(habit) {
+  return `
+    <div class="habit-card">
+      <span>${habit.emoji}</span>
+      <h3>${habit.name}</h3>
+      <button>Complete</button>
+    </div>
+  `;
+}
+
+function renderHabits() {
+  const container = document.getElementById("habit-list");
+
+  if (!container) return;
+
+  container.innerHTML = habits
+    .map(createHabitCard)
+    .join("");
+}
+
+renderHabits();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
