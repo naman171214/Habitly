@@ -1,119 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta chacset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Habit Tracker</title>
- <link rel="stylesheet" href="style.css">
-<script src="script.js"></script>
+    <meta name="description" content="Habitly - Build better habits every day.">
+
+    <title>Habit Tracker | </title>
+    
+
+   
+    <link rel="stylesheet" href="style.css">
 </head>
 
-    <body>
-    
-    <header>
-        <h1>Habitly</h1>
-        <p>Monday, 14 December</p>
+<body>
+
+   
+    <header class="header">
+        <div class="container header-content">
+            <h1> Habitly</h1>
+            <p id="current-date">Build better habits every day!</p>
+        </div>
     </header>
 
-    
-    <main>
+    <main class="container">
 
-        <h2>Your Daily Progress</h2>
+        
+        <section class="quote-section">
+            <h2>Daily Inspiration</h2>
+            <p id="quote-text">Loading...</p>
+            <p id="quote-author"></p>
+        </section>
 
-          <section class="stats">
-
+        
+        <section class="stats">
             <div class="stat-card">
                 <h3>Done Today</h3>
-                <p>3/5</p>
+                <p id="done-today">0/0</p>
             </div>
 
             <div class="stat-card">
-                <h3>Best Streak</h3>
-                <p>12 Days</p>
+                <h3>Total Habits</h3>
+                <p id="total-habits">0</p>
             </div>
 
             <div class="stat-card">
-                <h3>This Week</h3>
-                <p>78%</p>
+                <h3>Keep Going</h3>
+                <p>Let's go</p>
             </div>
-
         </section>
-        <div class="add-habit">
-  <h2>Add a New Habit</h2>
 
-  <input
-    type="text"
-    id="habit-input"
-    placeholder="Enter habit name..."
-  >
+        
+        <section class="add-habit-section">
+            <h2> Add a New Habit</h2>
 
-  <div class="emoji-picker">
-    <button type="button" onclick="selectEmoji('💦')">💦</button>
-    <button type="button" onclick="selectEmoji('⚽')">⚽</button>
-    <button type="button" onclick="selectEmoji('💪')">💪</button>
-    <button type="button" onclick="selectEmoji('🚲')">🚲</button>
-    <button type="button" onclick="selectEmoji('💻')">💻</button>
-  </div>
+            <form id="habit-form">
 
-  <button type="button" onclick="addHabit()">Add Habit</button>
+                <input
+                    type="text"
+                    id="habit-input"
+                    placeholder="Enter your new habit..."
+                    autocomplete="off"
+                >
 
-  <p id="habit-message"></p>
-</div>
+                <div class="emoji-picker">
+                    <p>Choose an emoji:</p>
 
-<div id="habit-list"></div>
-          
-        <section class="habits">
+                    <label>
+                        <input type="radio" name="emoji" value="💦" checked>
+                        💦
+                    </label>
 
-            <h2>My Habits</h2>
+                    <label>
+                        <input type="radio" name="emoji" value="⚽">
+                        ⚽
+                    </label>
 
-            <div class="habit-card">
-                <h3>Drink Water</h3>
-                <p>7 Days Streak</p>
-                <button>Complete</button>
+                    <label>
+                        <input type="radio" name="emoji" value="💧">
+                        💧
+                    </label>
+
+                    <label>
+                        <input type="radio" name="emoji" value="⚽">
+                        ⚽
+                    </label>
+
+                    <label>
+                        <input type="radio" name="emoji" value="💪">
+                        💪
+                    </label>
+
+                    <label>
+                        <input type="radio" name="emoji" value="🚲">
+                        🚲
+                    </label>
+                </div>
+
+                <button type="submit" id="add-habit-btn">
+                    Add Habit
+                </button>
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        
+        <section class="habits-section">
+
+            <h2> My Habits</h2>
+
+            <div id="habits-list" class="habits">
+
+                
+
             </div>
 
-            <div class="habit-card">
-                <h3>Playing Football</h3>
-                <p>5 Days Streak</p>
-                <button>Complete</button>
-            </div>
-
-            <div class="habit-card">
-                <h3> Gym Workout</h3>
-                <p>10 Days Streak</p>
-                <button>Complete</button>
-            </div>
-
-            <div class="habit-card">
-                <h3>Bike Ride</h3>
-                <p>4 Days Streak</p>
-                <button>Complete</button>
-            </div>
-
-            <div class="habit-card">
-                <h3>Learn Coding</h3>
-                <p>8 Days Streak </p>
-                <button>Complete</button>
-            </div>
+            <p id="empty-state">
+                No habits yet. Add your first habit! 
+            </p>
 
         </section>
 
     </main>
 
     
-    <footer>
-        <p>Built with the CodGen Frontend Internship | 
-            codgen.in</p>
+    <footer class="footer">
+        <p>
+            Built with the CodGen Frontend Internship |
+            <a href="https://codgen.in">codgen.in</a>
+        </p>
     </footer>
 
-</body>
-</html>
-
-
-
-
-
     
-    
+    <script src="script.js"></script>
+
 </body>
 </html>
