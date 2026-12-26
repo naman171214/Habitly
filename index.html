@@ -52,8 +52,30 @@
             </div>
 
         </section>
+        <div class="add-habit">
+  <h2>Add a New Habit</h2>
 
+  <input
+    type="text"
+    id="habit-input"
+    placeholder="Enter habit name..."
+  >
 
+  <div class="emoji-picker">
+    <button type="button" onclick="selectEmoji('💦')">💦</button>
+    <button type="button" onclick="selectEmoji('⚽')">⚽</button>
+    <button type="button" onclick="selectEmoji('💪')">💪</button>
+    <button type="button" onclick="selectEmoji('🚲')">🚲</button>
+    <button type="button" onclick="selectEmoji('💻')">💻</button>
+  </div>
+
+  <button type="button" onclick="addHabit()">Add Habit</button>
+
+  <p id="habit-message"></p>
+</div>
+
+<div id="habit-list"></div>
+          
         <section class="habits">
 
             <h2>My Habits</h2>
