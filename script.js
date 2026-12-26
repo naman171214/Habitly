@@ -1,4 +1,4 @@
-Let Habits =[
+let Habits =[
   { 
     id: 1,
     name: "Drink Water",
