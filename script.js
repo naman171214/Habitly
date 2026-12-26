@@ -2,7 +2,7 @@ let Habits =[
   { 
     id: 1,
     name: "Drink Water",
-    emoji:💦,
+    emoji:"💦",
     completeDates: []
 },
  { 
@@ -19,7 +19,7 @@ let Habits =[
 },
 { 
     id: 4,
-    name: "Bike Ride",, 
+    name: "Bike Ride", 
     emoji: "🚲",
     completeDates: []
 },
